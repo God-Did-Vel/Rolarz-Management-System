@@ -18,7 +18,7 @@ const TESTIMONIALS = [
         title: "Executive Director"
     },
     {
-        quote: "Vandin Royal Hotel & Suites doesn't just offer a place to stay; it offers an immersion into absolute luxury and tranquility.",
+        quote: "Rolarz Hotel & Suites, doesn't just offer a place to stay; it offers an immersion into absolute luxury and tranquility.",
         author: "Sophia Laurent",
         title: "Fashion Editor"
     }

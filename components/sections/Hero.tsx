@@ -72,7 +72,7 @@ export default function Hero() {
                 >
                     <Award size={14} className="text-accent" />
                     <span className="text-[10px] md:text-xs uppercase tracking-[0.25em] font-semibold text-accent/90">
-                        ★★★★★ World Luxury Hotel Awards 2026 Winner
+                        ★★★★★
                     </span>
                 </motion.div>
 
@@ -93,8 +93,8 @@ export default function Hero() {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 1, delay: 0.7 }}
                 >
-                    Vandin <br className="hidden sm:inline" />
-                    <span className="italic font-normal text-white/95">Royal Hotel &amp; Suites</span>
+                    Rolarz <br className="hidden sm:inline" />
+                    <span className="italic font-normal text-white/95">Hotel &amp; Suites</span>
                 </motion.h1>
 
                 {/* Tagline */}

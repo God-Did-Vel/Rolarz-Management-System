@@ -1,8 +1,5 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  turbopack: {
-    root: './frontend',
-  },
+  turbopack: { root: path.resolve(".") },
 };
-
 export default nextConfig;

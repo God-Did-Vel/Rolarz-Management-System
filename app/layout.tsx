@@ -8,17 +8,17 @@ import SplashScreen from "@/components/ui/SplashScreen";
 import ClientLayoutWrapper from "@/components/layout/ClientLayoutWrapper";
 
 export const metadata: Metadata = {
-  title: "Vandin Royal Hotel & Suites | Premium Luxury Hotel",
-  description: "Experience the ultimate luxury at Vandin Royal Hotel & Suites. Book bespoke suites, fine dining, and wellness retreats.",
-  keywords: "Vandin Royal Hotel & Suites, luxury hotel, 5-star suites, fine dining, luxury spa, boutique hotel",
+  title: "Rolarz Hotel & Suites | Premium Luxury Hotel",
+  description: "Experience the ultimate luxury at Rolarz Hotel & Suites. Book bespoke suites, fine dining, and wellness retreats.",
+  keywords: "Rolarz Hotel & Suites, luxury hotel, 5-star suites, fine dining, luxury spa, boutique hotel",
   icons: {
     icon: "/favicon.ico",
     apple: "/apple-touch-icon.png",
   },
   openGraph: {
-    title: "Vandin Royal Hotel & Suites | Premium Luxury Hotel",
-    description: "Experience the ultimate luxury at Vandin Royal Hotel & Suites.",
-    siteName: "Vandin Royal Hotel & Suites",
+    title: "Rolarz Hotel & Suites | Premium Luxury Hotel",
+    description: "Experience the ultimate luxury at Rolarz Hotel & Suites.",
+    siteName: "Rolarz Hotel & Suites",
     type: "website",
   }
 };

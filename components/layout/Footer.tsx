@@ -18,7 +18,7 @@ export default function Footer() {
 
         try {
             await apiClient.post("/api/newsletter/subscribe", { email });
-            setStatus({ type: 'success', message: "Welcome to Vandin Privileged Members Club." });
+            setStatus({ type: 'success', message: "Welcome to  Rolarz Privileged Members Club." });
             setEmail("");
         } catch (error: any) {
             setStatus({
@@ -41,14 +41,14 @@ export default function Footer() {
                     <div className="lg:col-span-2 space-y-6">
                         <Link href="/" className="flex items-center gap-3 group inline-flex">
                             <div className="w-11 h-11 rounded-[15px] border border-accent/40 bg-black/60 flex items-center justify-center group-hover:border-accent transition-all">
-                                <span className="font-cinzel text-accent font-bold text-xl">V</span>
+                                <span className="font-cinzel text-accent font-bold text-xl">R</span>
                             </div>
                             <div className="flex flex-col">
                                 <span className="text-2xl font-serif text-white tracking-[0.2em] uppercase block">
-                                    Vandin
+                                    Rolarz
                                 </span>
                                 <span className="text-[9px] tracking-[0.4em] uppercase text-accent font-semibold">
-                                    Royal Hotel &amp; Suites
+                                    Hotel &amp; Suites
                                 </span>
                             </div>
                         </Link>
@@ -89,7 +89,7 @@ export default function Footer() {
                         <ul className="space-y-3.5 font-light text-gray-400 text-sm">
                             <li className="flex items-start gap-2.5">
                                 <MapPin size={16} className="text-accent flex-shrink-0 mt-1" />
-                                <span>104 Vandin Boulevard, Victoria Island / Benin</span>
+                                <span>104 Rolarz Boulevard, Victoria Island / Benin</span>
                             </li>
                             <li className="flex items-center gap-2.5">
                                 <Phone size={16} className="text-accent flex-shrink-0" />
@@ -97,7 +97,7 @@ export default function Footer() {
                             </li>
                             <li className="flex items-center gap-2.5">
                                 <Mail size={16} className="text-accent flex-shrink-0" />
-                                <span>concierge@vandin-hotel.com</span>
+                                <span>concierge@royalz-hotel.com</span>
                             </li>
                             <li className="text-xs text-gray-500 pt-1">
                                 24/7 Dedicated Royal Butler &amp; Valet Service
@@ -135,7 +135,7 @@ export default function Footer() {
                                         <span>Subscribing...</span>
                                     </>
                                 ) : (
-                                    'Join Vandin Club'
+                                    'Join Royalz Club'
                                 )}
                             </button>
 
@@ -151,7 +151,7 @@ export default function Footer() {
 
                 {/* Bottom Copyright & Social */}
                 <div className="mt-10 flex flex-col md:flex-row items-center justify-between text-gray-500 text-xs font-light gap-4">
-                    <p>&copy; {new Date().getFullYear()} Vandin Royal Hotel &amp; Suites. All rights reserved. Designed for Extraordinary Living.</p>
+                    <p>&copy; {new Date().getFullYear()} Rolarz Hotel &amp; Suites. All rights reserved. Designed for Extraordinary Living.</p>
                     
                     <div className="flex space-x-6 items-center">
                         <Link href="/privacy" className="hover:text-accent transition-colors">Privacy Policy</Link>
